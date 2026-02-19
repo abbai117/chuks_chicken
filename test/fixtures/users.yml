@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  email: MyString
+  phone: MyString
+  otp: MyString
+  verified: false
+  referral_code: MyString
+
+two:
+  email: MyString
+  phone: MyString
+  otp: MyString
+  verified: false
+  referral_code: MyString
